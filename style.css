@@ -275,6 +275,8 @@ button { font: inherit; color: inherit; }
 .foot__legal { grid-row: 3; margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
 /* la langue : la langue courante en blanc, l'autre en lien */
 .foot__lang { display: flex; align-items: baseline; gap: 20px; }
+.foot__rights { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; }
+.foot__rights a { display: inline-block; padding-block: 5px; }
 .foot__lang [aria-current] { color: var(--on-dark); }
 
 /* ---------- autres pages : la feuille grise en tête, comme l'accueil ---------- */
