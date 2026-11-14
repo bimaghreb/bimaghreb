@@ -1,6 +1,6 @@
 ---
 ---
-<!-- FICHIER GENERE le 2026-10-24 par construire.py — NE PAS MODIFIER ICI.
+<!-- FICHIER GENERE le 2026-11-14 par construire.py — NE PAS MODIFIER ICI.
      Le texte de cette page se trouve dans site_source/pages/accueil.html
      Le pied de page : site_source/fragments/pied.html -->
 <!doctype html>
@@ -40,7 +40,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg?v=1ea5dbb9">
 <link rel="preload" href="assets/polices/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/polices/ibm-plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=99e03000">
+<link rel="stylesheet" href="style.css?v=94f48916">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -84,188 +84,188 @@
      (fragments/navigation.html) ; le pied est commun (fragments/pied.html). -->
 <a class="skip" href="#contenu">Aller au contenu</a>
 
-<!-- ACCUEIL (refonte du 24/10/2026, variante A ; gabarit : gabarit.html).
+<!-- ACCUEIL (refonte du 13/11/2026, direction « Les phases » ; gabarit : gabarit.html).
      La section des ouvrages est GENEREE : faire_travaux.py, depuis site_source/projets/. -->
 
   <header class="hero" id="hero">
     <div class="hero__sheet">
       <nav class="hero__nav" aria-label="Navigation principale">
         <ul class="hero__links hero__links--start">
+          <li><a href="#phases">Phases</a></li>
           <li><a href="#travaux">Travaux</a></li>
           <li><a href="#demarche">Démarche</a></li>
         </ul>
         <a class="hero__logo" href="#hero"><img src="assets/logo-horizontal.svg?v=f19e288e" width="720" height="220" alt="BIMaghreb Engineering, accueil"></a>
-        <ul class="hero__links hero__links--end">
-          <li><a href="#articles">Articles</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a></li>
-        </ul>
+        <div class="hero__end">
+          <ul class="hero__links">
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <a class="hero__lang" href="en/" hreflang="en" lang="en" aria-label="EN, English">EN</a>
+        </div>
       </nav>
-
       <div class="hero__text">
         <h1>De la conception<br> aux plans d’exécution</h1>
-        <p class="hero__lead">Études de structures en béton armé et en charpente métallique, menées sur la maquette BIM, pour les maîtres d’ouvrage et les bureaux d’études.</p>
-        <p class="hero__actions">
-          <a class="button" href="#contact">Prendre contact</a>
-          <a class="link" href="#travaux">Voir les travaux</a>
-        </p>
+        <div class="hero__row">
+          <p class="hero__lead">Études de structures en béton armé et en charpente métallique, menées sur la maquette BIM, pour les maîtres d’ouvrage et les bureaux d’études.</p>
+          <p class="hero__actions">
+            <a class="button" href="#contact">Prendre contact</a>
+            <a class="link" href="#phases">Où en est votre projet ?</a>
+          </p>
+        </div>
       </div>
     </div>
-
     <div class="hero__photo">
       <div class="hero__frames">
-        <img class="is-on" data-frame="chantier" src="assets/en-tete-chantier-1600.webp?v=8cce06da" srcset="assets/en-tete-chantier-960.webp?v=f49bf28a 960w, assets/en-tete-chantier-1600.webp?v=8cce06da 1600w, assets/en-tete-chantier-2400.webp?v=3336c1ee 2400w" sizes="(max-width: 1099px) 100vw, 50vw" width="2400" height="1600" fetchpriority="high" decoding="async" alt="Grues au-dessus d’immeubles en construction, au crépuscule">
-        <img data-frame="beton" src="assets/accueil/attentes-poteaux-dalle-1000.webp?v=84f72968" srcset="assets/accueil/attentes-poteaux-dalle-1000.webp?v=84f72968 1000w, assets/accueil/attentes-poteaux-dalle-2000.webp?v=75c7d713 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="1125" decoding="async" alt="Armatures de poteaux en attente au-dessus d’une dalle en béton, sur un toit">
-        <img data-frame="charpente" src="assets/accueil/poutres-acier-chantier-1200.webp?v=049e9940" srcset="assets/accueil/poutres-acier-chantier-1000.webp?v=8d3120e5 1000w, assets/accueil/poutres-acier-chantier-1200.webp?v=049e9940 1200w" sizes="(max-width: 1099px) 100vw, 50vw" width="1200" height="797" decoding="async" alt="Poutres et fermes en acier d’un bâtiment en construction, ombres portées au sol">
+        <img class="is-on" data-frame="chantier" src="assets/en-tete-chantier-1600.webp?v=8cce06da" srcset="assets/en-tete-chantier-960.webp?v=f49bf28a 960w, assets/en-tete-chantier-1600.webp?v=8cce06da 1600w, assets/en-tete-chantier-2400.webp?v=3336c1ee 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" decoding="async" alt="Grues au-dessus d’immeubles en construction, au crépuscule">
+        <img data-frame="beton" fetchpriority="low" src="assets/accueil/attentes-poteaux-dalle-1000.webp?v=84f72968" srcset="assets/accueil/attentes-poteaux-dalle-640.webp?v=205b44fe 640w, assets/accueil/attentes-poteaux-dalle-1000.webp?v=84f72968 1000w, assets/accueil/attentes-poteaux-dalle-2000.webp?v=75c7d713 2000w" sizes="100vw" width="2000" height="1125" decoding="async" alt="Armatures de poteaux en attente au-dessus d’une dalle en béton, sur un toit">
+        <img data-frame="charpente" fetchpriority="low" src="assets/accueil/poutres-acier-chantier-1200.webp?v=049e9940" srcset="assets/accueil/poutres-acier-chantier-640.webp?v=9f5a5ec7 640w, assets/accueil/poutres-acier-chantier-1000.webp?v=8d3120e5 1000w, assets/accueil/poutres-acier-chantier-1200.webp?v=049e9940 1200w" sizes="100vw" width="1200" height="797" decoding="async" alt="Poutres et fermes en acier d’un bâtiment en construction, ombres portées au sol">
       </div>
     </div>
   </header>
 
   <main id="contenu">
-    <section class="work" id="travaux" aria-labelledby="travaux-titre">
-      <div class="work__intro wrap grid">
+    <section class="phases" id="phases" aria-labelledby="phases-titre">
+      <div class="phases__head wrap grid">
+        <h2 id="phases-titre" data-reveal>À chaque phase, son étude</h2>
+        <p class="phases__statement" data-reveal style="--d: 90ms">Choisissez la phase de votre projet : ce qui s’y décide, ce que vous recevez, ce qu’il faut transmettre.</p>
+      </div>
+      <!-- sans script : pas d'onglets, les trois phases se lisent a la suite -->
+      <div class="phases__tabs wrap" role="tablist" aria-label="Phase du projet">
+        <button class="phases__tab" type="button" role="tab" id="onglet-conception" aria-controls="phase-conception" aria-selected="true">Conception</button>
+        <button class="phases__tab" type="button" role="tab" id="onglet-avant-projet" aria-controls="phase-avant-projet" aria-selected="false" tabindex="-1">Avant-projet</button>
+        <button class="phases__tab" type="button" role="tab" id="onglet-execution" aria-controls="phase-execution" aria-selected="false" tabindex="-1">Exécution</button>
+      </div>
+      <div class="phases__panels wrap">
+        <div class="phase" id="phase-conception" role="tabpanel" aria-labelledby="onglet-conception">
+          <div class="phase__text">
+            <h3>Conception</h3>
+            <p class="phase__lead">Avec l’architecte, avant que les plans ne soient figés.</p>
+            <div class="phase__cols">
+              <div class="phase__col"><h4>Ce qui se décide</h4><ul><li>Système porteur et matériau</li><li>Trame des poteaux et des voiles</li><li>Prédimensionnement des éléments</li></ul></div>
+              <div class="phase__col"><h4>Vous recevez</h4><ul><li>Plans de principe de la structure</li><li>Note de prédimensionnement</li><li>Avant-métré</li></ul></div>
+              <div class="phase__col"><h4>À transmettre</h4><ul><li>Esquisse ou plans d’architecte</li><li>Localisation du terrain</li><li>Nombre de niveaux et usage</li></ul></div>
+            </div>
+            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=%C3%89tude%20de%20structure%2C%20phase%20%3A%20Conception&amp;body=Projet%20%3A%20%0ALocalisation%20%3A%20%0APhase%20%3A%20Conception%0ADocuments%20joints%20%3A%20esquisse%20ou%20plans%20d%27architecte%2C%20localisation%20du%20terrain%2C%20nombre%20de%20niveaux%20et%20usage%0A">Écrire pour cette phase</a></p>
+          </div>
+          <img class="phase__photo" src="assets/accueil/modelisation-3d-ecran-800.webp?v=19ae14f7" width="800" height="1000" loading="lazy" decoding="async" alt="Poste de travail : une ossature modélisée en 3D à l’écran">
+        </div>
+        <div class="phase" id="phase-avant-projet" role="tabpanel" aria-labelledby="onglet-avant-projet" data-attente>
+          <div class="phase__text">
+            <h3>Avant-projet</h3>
+            <p class="phase__lead">La structure est calculée dans son ensemble.</p>
+            <div class="phase__cols">
+              <div class="phase__col"><h4>Ce qui se décide</h4><ul><li>Descente de charges et étude sismique</li><li>Dimensions des poteaux, des poutres et des voiles</li><li>Type et dimensions des fondations</li></ul></div>
+              <div class="phase__col"><h4>Vous recevez</h4><ul><li>Note d’hypothèses</li><li>Plans de coffrage</li><li>Note de calcul</li><li>Métré</li></ul></div>
+              <div class="phase__col"><h4>À transmettre</h4><ul><li>Plans d’architecte arrêtés</li><li>Rapport géotechnique</li><li>Charges particulières : équipements, stockage</li></ul></div>
+            </div>
+            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=%C3%89tude%20de%20structure%2C%20phase%20%3A%20Avant-projet&amp;body=Projet%20%3A%20%0ALocalisation%20%3A%20%0APhase%20%3A%20Avant-projet%0ADocuments%20joints%20%3A%20plans%20d%27architecte%20arr%C3%AAt%C3%A9s%2C%20rapport%20g%C3%A9otechnique%2C%20charges%20particuli%C3%A8res%20%3A%20%C3%A9quipements%2C%20stockage%0A">Écrire pour cette phase</a></p>
+          </div>
+          <img class="phase__photo" src="assets/photos/beton-arme-cage-armatures-1200.webp?v=5682dd5f" srcset="assets/photos/beton-arme-cage-armatures-640.webp?v=5223291a 640w, assets/photos/beton-arme-cage-armatures-1200.webp?v=5682dd5f 1200w" sizes="(max-width: 1099px) 100vw, 32vw" width="1200" height="800" loading="lazy" decoding="async" alt="Cage d’armatures d’un ouvrage en béton armé, avant bétonnage">
+        </div>
+        <div class="phase" id="phase-execution" role="tabpanel" aria-labelledby="onglet-execution" data-attente>
+          <div class="phase__text">
+            <h3>Exécution</h3>
+            <p class="phase__lead">Chaque élément est dessiné pour le chantier.</p>
+            <div class="phase__cols">
+              <div class="phase__col"><h4>Ce qui se décide</h4><ul><li>Ferraillage de chaque élément</li><li>Détails d’exécution</li><li>Quantités d’acier et de béton</li></ul></div>
+              <div class="phase__col"><h4>Vous recevez</h4><ul><li>Notes de calcul</li><li>Plans de coffrage et de ferraillage</li><li>Nomenclatures</li><li>Métré détaillé et estimation</li></ul></div>
+              <div class="phase__col"><h4>À transmettre</h4><ul><li>Plans d’architecte bons pour exécution</li><li>Rapport géotechnique</li><li>Réservations des autres lots</li></ul></div>
+            </div>
+            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=%C3%89tude%20de%20structure%2C%20phase%20%3A%20Ex%C3%A9cution&amp;body=Projet%20%3A%20%0ALocalisation%20%3A%20%0APhase%20%3A%20Ex%C3%A9cution%0ADocuments%20joints%20%3A%20plans%20d%27architecte%20bons%20pour%20ex%C3%A9cution%2C%20rapport%20g%C3%A9otechnique%2C%20r%C3%A9servations%20des%20autres%20lots%0A">Écrire pour cette phase</a></p>
+          </div>
+          <img class="phase__photo" src="assets/photos/ferraillage-ligatures-960.webp?v=1bc4abec" srcset="assets/photos/ferraillage-ligatures-480.webp?v=92df1a3b 480w, assets/photos/ferraillage-ligatures-960.webp?v=1bc4abec 960w" sizes="(max-width: 1099px) 100vw, 32vw" width="960" height="1200" loading="lazy" decoding="async" alt="Ferrailleur ligaturant une nappe d’armatures">
+        </div>
+      </div>
+    </section>
+
+    <section class="list" id="travaux" aria-labelledby="travaux-titre">
+      <div class="list__head wrap grid">
         <h2 id="travaux-titre" data-reveal>Ouvrages étudiés</h2>
         <p data-reveal style="--d: 90ms">Habitation, bureaux et commerces, industrie, lieux de réunion : des structures en béton armé et en charpente métallique.</p>
       </div>
-
-        <article class="plate plate--wide" style="--pos: 50% 72%">
-          <img src="assets/accueil/ouvrages/complexe-residentiel-1000.webp?v=70ad28ad" srcset="assets/accueil/ouvrages/complexe-residentiel-1000.webp?v=70ad28ad 1000w, assets/accueil/ouvrages/complexe-residentiel-2000.webp?v=e0a7b0d6 2000w" sizes="100vw" width="2000" height="2427" loading="lazy" decoding="async" alt="Immeuble d&#x27;habitation en chantier, planchers et poteaux en béton armé sous un ciel bleu">
-          <div class="plate__row">
-            <p class="plate__cat">Habitation · Béton armé</p>
-            <h3 class="plate__title">Immeubles d’habitation</h3>
-            <p class="plate__fact">Études d’exécution de la structure</p>
-          </div>
-        </article>
-      <div class="work__grid wrap">
-        <article class="plate" style="--pos: 50% 62%">
-          <img src="assets/accueil/ouvrages/villa-1000.webp?v=8037fb6b" srcset="assets/accueil/ouvrages/villa-1000.webp?v=8037fb6b 1000w, assets/accueil/ouvrages/villa-2000.webp?v=64da3e79 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="1540" loading="lazy" decoding="async" alt="Villa en gros œuvre, ossature en béton brut et grandes baies">
-          <div class="plate__row">
-            <p class="plate__cat">Habitation · Béton armé</p>
-            <h3 class="plate__title">Villas</h3>
-            <p class="plate__fact">Études de structure et plans d’exécution</p>
-          </div>
-        </article>
-        <article class="plate" style="--pos: 55% 60%">
-          <img src="assets/accueil/ouvrages/maison-individuelle-1000.webp?v=2488228c" srcset="assets/accueil/ouvrages/maison-individuelle-1000.webp?v=2488228c 1000w, assets/accueil/ouvrages/maison-individuelle-2000.webp?v=62a50359 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="1505" loading="lazy" decoding="async" alt="Maison individuelle à étage, poteaux et dalles en béton armé">
-          <div class="plate__row">
-            <p class="plate__cat">Habitation · Béton armé</p>
-            <h3 class="plate__title">Maisons individuelles</h3>
-            <p class="plate__fact">Ossature, fondations et plans de ferraillage</p>
-          </div>
-        </article>
-        <article class="plate" style="--pos: 50% 30%">
-          <img src="assets/accueil/ouvrages/immeuble-bureaux-1000.webp?v=4d2a4907" srcset="assets/accueil/ouvrages/immeuble-bureaux-1000.webp?v=4d2a4907 1000w, assets/accueil/ouvrages/immeuble-bureaux-2000.webp?v=f1b55a80 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="3000" loading="lazy" decoding="async" alt="Angle d&#x27;un immeuble en construction, planchers en béton armé superposés">
-          <div class="plate__row">
-            <p class="plate__cat">Bureaux et commerces · Béton armé</p>
-            <h3 class="plate__title">Immeubles de bureaux et de commerces</h3>
-            <p class="plate__fact">Études de structure</p>
-          </div>
-        </article>
-        <article class="plate" style="--pos: 50% 36%">
-          <img src="assets/accueil/ouvrages/hangar-metallique-1000.webp?v=638b3bdd" srcset="assets/accueil/ouvrages/hangar-metallique-1000.webp?v=638b3bdd 1000w, assets/accueil/ouvrages/hangar-metallique-2000.webp?v=7b7fb739 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="3000" loading="lazy" decoding="async" alt="Portiques métalliques d&#x27;un hangar vus d&#x27;en bas, contre le ciel">
-          <div class="plate__row">
-            <p class="plate__cat">Industrie et stockage · Charpente métallique</p>
-            <h3 class="plate__title">Hangars et bâtiments industriels</h3>
-            <p class="plate__fact">Charpente métallique en portiques</p>
-          </div>
-        </article>
-        <article class="plate plate--tall" style="--pos: 46% 55%">
-          <img src="assets/accueil/ouvrages/centre-culturel-1000.webp?v=47190ae7" srcset="assets/accueil/ouvrages/centre-culturel-1000.webp?v=47190ae7 1000w, assets/accueil/ouvrages/centre-culturel-2000.webp?v=3e0e25b8 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="1328" loading="lazy" decoding="async" alt="Nappe d&#x27;armatures avant le bétonnage, un ouvrier la traverse, vue d&#x27;en haut">
-          <div class="plate__row">
-            <p class="plate__cat">Lieux de réunion · Béton armé</p>
-            <h3 class="plate__title">Équipements publics</h3>
-            <p class="plate__fact">Études de structure</p>
-          </div>
-        </article>
-        <article class="plate plate--tall" style="--pos: 42% 50%">
-          <img src="assets/accueil/ouvrages/mosquee-1000.webp?v=798a7231" srcset="assets/accueil/ouvrages/mosquee-1000.webp?v=798a7231 1000w, assets/accueil/ouvrages/mosquee-2000.webp?v=6fac9de5 2000w" sizes="(max-width: 1099px) 100vw, 50vw" width="2000" height="3000" loading="lazy" decoding="async" alt="Minaret d&#x27;une mosquée aux façades ocre, sous un ciel bleu">
-          <div class="plate__row">
-            <p class="plate__cat">Lieux de réunion · Béton armé</p>
-            <h3 class="plate__title">Mosquées</h3>
-            <p class="plate__fact">Ossature, coupole et minaret</p>
-          </div>
-        </article>
+      <div class="list__body wrap grid">
+        <ul class="list__rows">
+          <li class="list__row is-on" data-ouvrage="0">
+            <h3>Immeubles d’habitation</h3>
+            <p class="list__cat">Habitation · Béton armé</p>
+            <p class="list__fact">Études d’exécution de la structure</p>
+            <img class="list__thumb" style="--pos: 50% 72%" src="assets/accueil/ouvrages/complexe-residentiel-640.webp?v=e240c9e7" srcset="assets/accueil/ouvrages/complexe-residentiel-640.webp?v=e240c9e7 640w, assets/accueil/ouvrages/complexe-residentiel-1000.webp?v=70ad28ad 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="1213" loading="lazy" decoding="async" alt="Immeuble d&#x27;habitation en chantier, planchers et poteaux en béton armé sous un ciel bleu">
+          </li>
+          <li class="list__row" data-ouvrage="1">
+            <h3>Villas</h3>
+            <p class="list__cat">Habitation · Béton armé</p>
+            <p class="list__fact">Études de structure et plans d’exécution</p>
+            <img class="list__thumb" style="--pos: 50% 62%" src="assets/accueil/ouvrages/villa-640.webp?v=7bb501dc" srcset="assets/accueil/ouvrages/villa-640.webp?v=7bb501dc 640w, assets/accueil/ouvrages/villa-1000.webp?v=8037fb6b 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="770" loading="lazy" decoding="async" alt="Villa en gros œuvre, ossature en béton brut et grandes baies">
+          </li>
+          <li class="list__row" data-ouvrage="2">
+            <h3>Maisons individuelles</h3>
+            <p class="list__cat">Habitation · Béton armé</p>
+            <p class="list__fact">Ossature, fondations et plans de ferraillage</p>
+            <img class="list__thumb" style="--pos: 55% 60%" src="assets/accueil/ouvrages/maison-individuelle-640.webp?v=216b9aef" srcset="assets/accueil/ouvrages/maison-individuelle-640.webp?v=216b9aef 640w, assets/accueil/ouvrages/maison-individuelle-1000.webp?v=2488228c 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="752" loading="lazy" decoding="async" alt="Maison individuelle à étage, poteaux et dalles en béton armé">
+          </li>
+          <li class="list__row" data-ouvrage="3">
+            <h3>Immeubles de bureaux et de commerces</h3>
+            <p class="list__cat">Bureaux et commerces · Béton armé</p>
+            <p class="list__fact">Études de structure</p>
+            <img class="list__thumb" style="--pos: 50% 30%" src="assets/accueil/ouvrages/immeuble-bureaux-640.webp?v=f2b3a87f" srcset="assets/accueil/ouvrages/immeuble-bureaux-640.webp?v=f2b3a87f 640w, assets/accueil/ouvrages/immeuble-bureaux-1000.webp?v=4d2a4907 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="1500" loading="lazy" decoding="async" alt="Angle d&#x27;un immeuble en construction, planchers en béton armé superposés">
+          </li>
+          <li class="list__row" data-ouvrage="4">
+            <h3>Hangars et bâtiments industriels</h3>
+            <p class="list__cat">Industrie et stockage · Charpente métallique</p>
+            <p class="list__fact">Charpente métallique en portiques</p>
+            <img class="list__thumb" style="--pos: 50% 36%" src="assets/accueil/ouvrages/hangar-metallique-640.webp?v=6b37ba2e" srcset="assets/accueil/ouvrages/hangar-metallique-640.webp?v=6b37ba2e 640w, assets/accueil/ouvrages/hangar-metallique-1000.webp?v=638b3bdd 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="1500" loading="lazy" decoding="async" alt="Portiques métalliques d&#x27;un hangar vus d&#x27;en bas, contre le ciel">
+          </li>
+          <li class="list__row" data-ouvrage="5">
+            <h3>Équipements publics</h3>
+            <p class="list__cat">Lieux de réunion · Béton armé</p>
+            <p class="list__fact">Études de structure</p>
+            <img class="list__thumb" style="--pos: 46% 55%" src="assets/accueil/ouvrages/centre-culturel-640.webp?v=91d0652e" srcset="assets/accueil/ouvrages/centre-culturel-640.webp?v=91d0652e 640w, assets/accueil/ouvrages/centre-culturel-1000.webp?v=47190ae7 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="664" loading="lazy" decoding="async" alt="Nappe d&#x27;armatures avant le bétonnage, un ouvrier la traverse, vue d&#x27;en haut">
+          </li>
+          <li class="list__row" data-ouvrage="6">
+            <h3>Mosquées</h3>
+            <p class="list__cat">Lieux de réunion · Béton armé</p>
+            <p class="list__fact">Ossature, coupole et minaret</p>
+            <img class="list__thumb" style="--pos: 42% 50%" src="assets/accueil/ouvrages/mosquee-640.webp?v=280b8f15" srcset="assets/accueil/ouvrages/mosquee-640.webp?v=280b8f15 640w, assets/accueil/ouvrages/mosquee-1000.webp?v=798a7231 1000w" sizes="(max-width: 599px) 78vw, 420px" width="1000" height="1500" loading="lazy" decoding="async" alt="Minaret d&#x27;une mosquée aux façades ocre, sous un ciel bleu">
+          </li>
+        </ul>
+        <div class="list__photo" aria-hidden="true">
+          <img class="is-on" data-ouvrage="0" style="--pos: 50% 72%" src="assets/accueil/ouvrages/complexe-residentiel-1000.webp?v=70ad28ad" srcset="assets/accueil/ouvrages/complexe-residentiel-1000.webp?v=70ad28ad 1000w, assets/accueil/ouvrages/complexe-residentiel-2000.webp?v=e0a7b0d6 2000w" sizes="50vw" width="1000" height="1213" loading="lazy" decoding="async" alt="">
+          <img data-ouvrage="1" style="--pos: 50% 62%" src="assets/accueil/ouvrages/villa-1000.webp?v=8037fb6b" srcset="assets/accueil/ouvrages/villa-1000.webp?v=8037fb6b 1000w, assets/accueil/ouvrages/villa-2000.webp?v=64da3e79 2000w" sizes="50vw" width="1000" height="770" loading="lazy" decoding="async" alt="">
+          <img data-ouvrage="2" style="--pos: 55% 60%" src="assets/accueil/ouvrages/maison-individuelle-1000.webp?v=2488228c" srcset="assets/accueil/ouvrages/maison-individuelle-1000.webp?v=2488228c 1000w, assets/accueil/ouvrages/maison-individuelle-2000.webp?v=62a50359 2000w" sizes="50vw" width="1000" height="752" loading="lazy" decoding="async" alt="">
+          <img data-ouvrage="3" style="--pos: 50% 30%" src="assets/accueil/ouvrages/immeuble-bureaux-1000.webp?v=4d2a4907" srcset="assets/accueil/ouvrages/immeuble-bureaux-1000.webp?v=4d2a4907 1000w, assets/accueil/ouvrages/immeuble-bureaux-2000.webp?v=f1b55a80 2000w" sizes="50vw" width="1000" height="1500" loading="lazy" decoding="async" alt="">
+          <img data-ouvrage="4" style="--pos: 50% 36%" src="assets/accueil/ouvrages/hangar-metallique-1000.webp?v=638b3bdd" srcset="assets/accueil/ouvrages/hangar-metallique-1000.webp?v=638b3bdd 1000w, assets/accueil/ouvrages/hangar-metallique-2000.webp?v=7b7fb739 2000w" sizes="50vw" width="1000" height="1500" loading="lazy" decoding="async" alt="">
+          <img data-ouvrage="5" style="--pos: 46% 55%" src="assets/accueil/ouvrages/centre-culturel-1000.webp?v=47190ae7" srcset="assets/accueil/ouvrages/centre-culturel-1000.webp?v=47190ae7 1000w, assets/accueil/ouvrages/centre-culturel-2000.webp?v=3e0e25b8 2000w" sizes="50vw" width="1000" height="664" loading="lazy" decoding="async" alt="">
+          <img data-ouvrage="6" style="--pos: 42% 50%" src="assets/accueil/ouvrages/mosquee-1000.webp?v=798a7231" srcset="assets/accueil/ouvrages/mosquee-1000.webp?v=798a7231 1000w, assets/accueil/ouvrages/mosquee-2000.webp?v=6fac9de5 2000w" sizes="50vw" width="1000" height="1500" loading="lazy" decoding="async" alt="">
+        </div>
       </div>
     </section>
 
-    <section class="steps" id="demarche" aria-labelledby="demarche-titre">
-      <div class="steps__head wrap grid">
-        <h2 id="demarche-titre" data-reveal>Démarche</h2>
-        <p class="steps__statement" data-reveal style="--d: 90ms">Le calcul et le dessin traités comme une seule chaîne.</p>
-        <div class="steps__controls" data-reveal style="--d: 180ms">
-          <button type="button" class="square" data-step="-1" aria-label="Principe précédent" aria-controls="steps-row">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
-          </button>
-          <button type="button" class="square" data-step="1" aria-label="Principe suivant" aria-controls="steps-row">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
-          </button>
-        </div>
+    <div class="fields wrap grid">
+      <div class="fields__one" data-reveal>
+        <h3>Béton armé</h3>
+        <p>Bâtiments d’habitation et immeubles de bureaux, équipements publics et lieux de culte, ouvrages enterrés et réservoirs.</p>
       </div>
-      <div class="steps__progress wrap" aria-hidden="true"><span class="steps__track"><span class="steps__fill"></span></span></div>
-
-      <ol class="steps__row" id="steps-row" tabindex="0" aria-label="Les cinq principes de la démarche">
-        <li class="step" style="--space: 96px; --space-s: 40px" data-reveal>
-          <h3>Maquette et calcul menés ensemble</h3>
-          <p>La maquette et la note de calcul procèdent des mêmes données. Cette base commune écarte le décalage entre le modèle, le calcul et le plan transmis au chantier.</p>
-          <div class="step__pic"><img src="assets/accueil/modelisation-3d-ecran-800.webp?v=19ae14f7" width="800" height="1000" loading="lazy" decoding="async" alt="Poste de travail : une ossature modélisée en 3D à l’écran"></div>
-        </li>
-        <li class="step" style="--space: 140px; --space-s: 64px; --d: 70ms" data-reveal>
-          <h3>Métrés et estimation</h3>
-          <p>Avant-métré dès les études, métré détaillé à partir des plans d’exécution, nomenclatures, puis estimation du projet.</p>
-          <div class="step__pic"><img src="assets/photos/ferraillage-ligatures-960.webp?v=1bc4abec" srcset="assets/photos/ferraillage-ligatures-480.webp?v=92df1a3b 480w, assets/photos/ferraillage-ligatures-960.webp?v=1bc4abec 960w" sizes="(max-width: 599px) 72vw, 30vw" width="960" height="1200" loading="lazy" decoding="async" alt="Mains gantées ligaturant des armatures à la pince"></div>
-        </li>
-        <li class="step" style="--space: 80px; --space-s: 32px; --d: 140ms" data-reveal>
-          <h3>L’article cité, toujours</h3>
-          <p>Chaque vérification porte la référence de l’article qui la fonde. Une note de calcul doit pouvoir être relue et contestée article par article.</p>
-          <div class="step__pic"><img src="assets/accueil/note-calcul-articles-800.webp?v=5d60c23e" width="800" height="1000" loading="lazy" decoding="async" alt="Extrait d’une note de calcul en béton armé : chaque valeur avec la référence de son article"></div>
-        </li>
-        <li class="step" style="--space: 124px; --space-s: 52px; --d: 210ms" data-reveal>
-          <h3>Hypothèses explicites</h3>
-          <p>Contrainte de sol, classe de béton, enrobage, catégorie sismique : les hypothèses figurent en tête de note.</p>
-          <div class="step__pic"><img src="assets/accueil/chantier-beton-arme-1910-800.webp?v=f57e2717" width="800" height="1000" loading="lazy" decoding="async" alt="Ossature en béton armé en cours de coffrage, poteaux et poutres, photographie de 1910"></div>
-        </li>
-        <li class="step" style="--space: 104px; --space-s: 44px; --d: 280ms" data-reveal>
-          <h3>Traçabilité</h3>
-          <p>Versions datées, hypothèses conservées, feuilles de calcul lisibles. Un calcul que l’on ne peut pas reprendre six mois plus tard n’a aucune valeur.</p>
-          <div class="step__pic"><img src="assets/accueil/armatures-torsadees-1907-800.webp?v=7095d0ef" width="800" height="1000" loading="lazy" decoding="async" alt="Barres d’armature torsadées en attente dans un coffrage en bois, photographie de 1907"></div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="domains" id="domaines" aria-labelledby="domaines-titre">
-      <div class="domain wrap">
-        <div class="domain__text">
-          <h2 id="domaines-titre" data-reveal>Béton armé et charpente métallique.</h2>
-          <h3 data-reveal>Béton armé</h3>
-          <p data-reveal style="--d: 80ms">Bâtiments d’habitation et immeubles de bureaux, équipements publics et lieux de culte, ouvrages enterrés et réservoirs.</p>
-          <div class="domain__deliver" data-reveal style="--d: 160ms">
-            <p class="domain__label">Livrables</p>
-            <ul>
-              <li>Notes de calcul</li>
-              <li>Plans de coffrage et de ferraillage</li>
-              <li>Nomenclatures</li>
-              <li>Métrés</li>
-            </ul>
-          </div>
-        </div>
-        <img class="domain__photo" data-reveal style="--d: 120ms; --crop: 50% 50%" src="assets/photos/beton-arme-cage-armatures-1200.webp?v=5682dd5f" srcset="assets/photos/beton-arme-cage-armatures-640.webp?v=5223291a 640w, assets/photos/beton-arme-cage-armatures-1200.webp?v=5682dd5f 1200w" sizes="(max-width: 1099px) 100vw, 45vw" width="1200" height="900" loading="lazy" decoding="async" alt="Cage d’armatures en acier vue de l’intérieur, vers le ciel">
+      <div class="fields__one" data-reveal style="--d: 90ms">
+        <h3>Charpente métallique</h3>
+        <p>Halls industriels, hangars et couvertures de grande portée, ainsi que les ouvrages mixtes associant une ossature métallique à une structure en béton.</p>
       </div>
+    </div>
 
-      <div class="domain wrap">
-        <div class="domain__text">
-          <h3 data-reveal>Charpente métallique</h3>
-          <p data-reveal style="--d: 80ms">Halls industriels, hangars et couvertures de grande portée, ainsi que les ouvrages mixtes associant une ossature métallique à une structure en béton.</p>
-          <div class="domain__deliver" data-reveal style="--d: 160ms">
-            <p class="domain__label">Livrables</p>
-            <ul>
-              <li>Notes de calcul</li>
-              <li>Plans d’ensemble et de détail</li>
-              <li>Nomenclatures</li>
-              <li>Métrés</li>
-            </ul>
-          </div>
+    <section class="method" id="demarche" aria-labelledby="demarche-titre">
+      <div class="wrap grid">
+        <div class="method__head">
+          <h2 id="demarche-titre" data-reveal>Démarche</h2>
+          <p class="method__statement" data-reveal style="--d: 90ms">Le calcul et le dessin traités comme une seule chaîne.</p>
+          <img class="method__photo" data-reveal src="assets/photos/charpente-metallique-ossature-1200.webp?v=e40ba6a3" srcset="assets/photos/charpente-metallique-ossature-640.webp?v=7af9ab14 640w, assets/photos/charpente-metallique-ossature-1200.webp?v=e40ba6a3 1200w" sizes="(max-width: 1099px) 100vw, 40vw" width="1200" height="800" loading="lazy" decoding="async" alt="Ossature en charpente métallique en cours de montage">
         </div>
-        <img class="domain__photo" data-reveal style="--d: 120ms; --crop: 60% 45%" src="assets/photos/charpente-metallique-ossature-1200.webp?v=e40ba6a3" srcset="assets/photos/charpente-metallique-ossature-640.webp?v=7af9ab14 640w, assets/photos/charpente-metallique-ossature-1200.webp?v=e40ba6a3 1200w" sizes="(max-width: 1099px) 100vw, 45vw" width="1200" height="900" loading="lazy" decoding="async" alt="Ossature de charpente métallique, portiques et contreventements contre un ciel pâle">
+        <ul class="method__items">
+          <li data-reveal><h3>Maquette et calcul menés ensemble</h3><p>La maquette et la note de calcul procèdent des mêmes données. Cette base commune écarte le décalage entre le modèle, le calcul et le plan transmis au chantier.</p></li>
+          <li data-reveal><h3>Métrés et estimation</h3><p>Avant-métré dès les études, métré détaillé à partir des plans d’exécution, nomenclatures, puis estimation du projet.</p></li>
+          <li data-reveal><h3>L’article cité, toujours</h3><p>Chaque vérification porte la référence de l’article qui la fonde. Une note de calcul doit pouvoir être relue et contestée article par article.</p></li>
+          <li data-reveal><h3>Hypothèses explicites</h3><p>Contrainte de sol, classe de béton, enrobage, catégorie sismique : les hypothèses figurent en tête de note.</p></li>
+          <li data-reveal><h3>Traçabilité</h3><p>Versions datées, hypothèses conservées, feuilles de calcul lisibles. Un calcul que l’on ne peut pas reprendre six mois plus tard n’a aucune valeur.</p></li>
+        </ul>
       </div>
     </section>
 
@@ -287,7 +287,7 @@
     </section>
 
     <section class="visit" id="contact" aria-labelledby="contact-titre">
-      <img class="visit__photo" src="assets/accueil/ossature-acier-vue-aerienne-1000.webp?v=608120cd" srcset="assets/accueil/ossature-acier-vue-aerienne-1000.webp?v=608120cd 1000w, assets/accueil/ossature-acier-vue-aerienne-2000.webp?v=70526da3 2000w" sizes="100vw" width="2000" height="1296" loading="lazy" decoding="async" alt="Ossature métallique d’un bâtiment en cours de montage sur son terrain, vue aérienne">
+      <img class="visit__photo" src="assets/accueil/ossature-acier-vue-aerienne-1000.webp?v=608120cd" srcset="assets/accueil/ossature-acier-vue-aerienne-640.webp?v=041ecbc0 640w, assets/accueil/ossature-acier-vue-aerienne-1000.webp?v=608120cd 1000w, assets/accueil/ossature-acier-vue-aerienne-2000.webp?v=70526da3 2000w" sizes="100vw" width="2000" height="1296" loading="lazy" decoding="async" alt="Ossature métallique d’un bâtiment en cours de montage sur son terrain, vue aérienne">
       <div class="visit__card" data-reveal>
         <h2 id="contact-titre">Prendre contact</h2>
         <p class="visit__intro">Pour un ouvrage à étudier, décrivez le projet, sa localisation et la phase d’études en cours.</p>
@@ -312,6 +312,7 @@
     <nav class="foot__col" aria-label="Pied de page" data-reveal style="--d: 70ms">
       <p class="foot__first">Navigation</p>
       <ul>
+        <li><a href="#phases">Phases</a></li>
         <li><a href="#travaux">Travaux</a></li>
         <li><a href="#demarche">Démarche</a></li>
         <li><a href="blog/">Articles</a></li>
@@ -343,6 +344,6 @@
 </footer>
 
 
-<script src="script.js?v=c952b6f7" defer></script>
+<script src="script.js?v=bb47536c" defer></script>
 </body>
 </html>

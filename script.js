@@ -1,8 +1,8 @@
-// BIMaghreb — script de TOUT le site (FR et EN), refonte du 24/10/2026, variante A.
+// BIMaghreb — script de TOUT le site (FR et EN), refonte du 13/11/2026, direction « Les phases ».
 // Fichier externe : la politique de securite du site interdit tout script ecrit dans la page.
 // Chaque bloc ne s'active que si la page contient ce qu'il anime.
 (() => {
-  // les entrees de section ne s'appliquent que si le script tourne (sans lui, tout reste visible)
+  // les onglets et les entrees de section ne s'appliquent que si le script tourne (sans lui, tout reste visible)
   document.documentElement.classList.add('js');
 
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -21,56 +21,54 @@
     }, HOLD + FADE);
   }
 
-  // 2. La démarche : la rangée défile sous le doigt, les deux boutons la font avancer d'une colonne.
-  const row = document.getElementById('steps-row');
-  if (row) {
-    const fill = document.querySelector('.steps__fill');
-    const prev = document.querySelector('[data-step="-1"]');
-    const nextBtn = document.querySelector('[data-step="1"]');
-    const update = () => {
-      const max = row.scrollWidth - row.clientWidth;
-      const share = row.scrollWidth ? row.clientWidth / row.scrollWidth : 1;
-      const p = max > 0 ? row.scrollLeft / max : 0;
-      if (fill) {
-        fill.style.width = (share * 100).toFixed(2) + '%';
-        fill.style.transform = `translateX(${(p * (1 / share - 1) * 100).toFixed(2)}%)`;
-      }
-      if (prev) prev.disabled = row.scrollLeft <= 2;
-      if (nextBtn) nextBtn.disabled = row.scrollLeft >= max - 2;
-    };
-    const stepBy = (dir) => {
-      const item = row.querySelector('.step');
-      const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
-      const w = item ? item.getBoundingClientRect().width + gap : row.clientWidth * 0.8;
-      row.scrollBy({ left: dir * w, behavior: calm.matches ? 'auto' : 'smooth' });
-    };
-    prev && prev.addEventListener('click', () => stepBy(-1));
-    nextBtn && nextBtn.addEventListener('click', () => stepBy(1));
-    row.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-    addEventListener('resize', update);
-    addEventListener('load', update);
-    update();
-  }
+  // 2. Les phases : un onglet, un panneau. Sans script, les trois panneaux se lisent a la suite.
+  const tabs = [...document.querySelectorAll('.phases__tab')];
+  const show = (tab) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (on) panel.removeAttribute('data-attente'); else panel.setAttribute('data-attente', '');
+    });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const next = tabs[(i + d + tabs.length) % tabs.length];
+      show(next); next.focus();
+    });
+  });
 
-  // 3. Entrées de section : une fois, à l'arrivée, seulement si le mouvement est accepté.
+  // 3. Les ouvrages : sur ordinateur, la photographie de droite suit la ligne survolee ou touchee.
+  const rows = [...document.querySelectorAll('.list__row')];
+  const photos = [...document.querySelectorAll('.list__photo img')];
+  const pick = (row) => {
+    rows.forEach((r) => r.classList.toggle('is-on', r === row));
+    photos.forEach((p) => p.classList.toggle('is-on', p.dataset.ouvrage === row.dataset.ouvrage));
+  };
+  rows.forEach((r) => {
+    r.addEventListener('pointerenter', () => pick(r));
+    r.addEventListener('click', () => pick(r));
+  });
+
+  // 4. Entrées de section : une fois, à l'arrivée, seulement si le mouvement est accepté.
   const targets = document.querySelectorAll('[data-reveal]');
   const reveal = (el) => el.classList.add('is-in');
   if (calm.matches || !('IntersectionObserver' in window)) { targets.forEach(reveal); return; }
-  // Les colonnes de la rangée arrivent ensemble, quand la rangée arrive (même celles hors champ à droite).
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
       if (!e.isIntersecting) continue;
-      if (e.target === row) row.querySelectorAll('[data-reveal]').forEach(reveal); else reveal(e.target);
+      reveal(e.target);
       io.unobserve(e.target);
     }
-  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
-  const watch = (el) => {
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+  targets.forEach((el) => {
     const r = el.getBoundingClientRect();
-    if (r.top < innerHeight && r.bottom > 0) { if (el === row) row.querySelectorAll('[data-reveal]').forEach(reveal); else reveal(el); }
-    else io.observe(el);
-  };
-  targets.forEach((el) => { if (!(row && row.contains(el))) watch(el); });
-  if (row) watch(row);
+    if (r.top < innerHeight && r.bottom > 0) reveal(el); else io.observe(el);
+  });
 })();
 
 /* Newsletter : le formulaire s'envoie normalement vers Brevo, mais dans un
