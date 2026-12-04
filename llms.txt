@@ -1,0 +1,18 @@
+# BIMaghreb
+
+> Études de structures en béton armé et en charpente métallique au Maroc, de la conception aux plans d'exécution, menées sur la maquette BIM. Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model.
+
+Le site présente les phases d'une étude de structure (conception, avant-projet, exécution), les types d'ouvrages étudiés (habitation, bureaux et commerces, industrie et stockage, lieux de réunion) et des articles techniques sur Revit et Robot Structural Analysis. Contact : bimaghreb@outlook.com.
+
+## Pages
+
+- [Accueil](https://bimaghreb.com/): phases d'étude, ouvrages étudiés, démarche, contact
+- [Articles](https://bimaghreb.com/blog/): notes de pratique sur la modélisation BIM et le calcul de structures
+- [Home (English)](https://bimaghreb.com/en/): stages, selected projects, approach, contact
+- [Articles (English)](https://bimaghreb.com/en/blog/): practice notes on BIM modelling and structural design
+
+## Articles
+
+- [Numéros de barres : de Robot vers Revit, automatiquement](https://bimaghreb.com/blog/numeros-barres-robot-vers-revit/)
+- [Modèle analytique Revit : repérer les nœuds déconnectés avant l'export](https://bimaghreb.com/blog/controle-modele-analytique-revit/)
+- [Poteaux et poutres en béton armé : des familles Revit prêtes pour Robot](https://bimaghreb.com/blog/familles-revit-beton-arme-robot/)
