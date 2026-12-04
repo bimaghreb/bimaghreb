@@ -1,5 +1,6 @@
 ---
 title: "Poteaux et poutres en béton armé : des familles Revit prêtes pour Robot"
+titre_court: "Familles Revit en béton armé prêtes pour Robot"
 description: "Une bibliothèque de familles paramétriques de poteaux et de poutres en béton armé, conçues pour passer de Revit à Robot Structural Analysis sans ressaisie."
 date: 2026-09-26 09:00:00 +0100
 ---

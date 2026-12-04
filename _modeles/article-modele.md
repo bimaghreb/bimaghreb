@@ -1,5 +1,6 @@
 ---
 title: "Titre de l'article"
+# titre_court: "…" (facultatif) : titre plus court pour Google si le titre dépasse 55 signes
 description: "Une ou deux phrases qui résument l'article. Elles s'affichent dans la liste des articles et dans les résultats de Google."
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Revit analytical model: finding disconnected nodes before export"
+titre_court: "Revit analytical model: disconnected nodes"
 description: "Two checks to find and fix disconnected analytical nodes before sending a Revit model for analysis: a view filter, then the error detection of Graitec PowerPack."
 date: 2026-09-26 10:00:00 +0100
 ---

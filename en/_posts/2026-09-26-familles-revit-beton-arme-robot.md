@@ -1,5 +1,6 @@
 ---
 title: "Reinforced concrete columns and beams: Revit families ready for Robot"
+titre_court: "Reinforced concrete Revit families for Robot"
 description: "A library of parametric reinforced concrete column and beam families, designed to go from Revit to Robot Structural Analysis without re-entering data."
 date: 2026-09-26 09:00:00 +0100
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Modèle analytique Revit : repérer les nœuds déconnectés avant l'export"
+titre_court: "Modèle analytique Revit : les nœuds déconnectés"
 description: "Deux contrôles pour trouver et corriger les nœuds analytiques déconnectés avant d'envoyer un modèle Revit au calcul : un filtre de vue, puis le contrôle analytique de Graitec PowerPack."
 date: 2026-09-26 10:00:00 +0100
 ---
