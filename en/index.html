@@ -17,7 +17,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' data: blob:; worker-src 'self' blob:; frame-src https://*.sibforms.com; form-action https://*.sibforms.com; base-uri 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Structural design and BIM modelling in Morocco — BIMaghreb</title>
-<meta name="description" content="Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model. Stages, projects, articles.">
+<meta name="description" content="Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model. Phases, projects, articles.">
 <meta name="author" content="Mohamed Bennani">
 <meta name="theme-color" content="#ED7D31">
 <link rel="canonical" href="https://bimaghreb.com/en/">
@@ -29,7 +29,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BIMaghreb">
 <meta property="og:title" content="Structural design and BIM modelling in Morocco — BIMaghreb">
-<meta property="og:description" content="Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model. Stages, projects, articles.">
+<meta property="og:description" content="Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model. Phases, projects, articles.">
 <meta property="og:url" content="https://bimaghreb.com/en/">
 <meta property="og:image" content="https://bimaghreb.com/assets/partage.png">
 <meta property="og:image:width" content="1200">
@@ -40,7 +40,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/logo-icon.svg?v=1ea5dbb9">
 <link rel="preload" href="../assets/polices/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/polices/ibm-plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=d75ddfb7">
+<link rel="stylesheet" href="../style.css?v=c96a148b">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -51,7 +51,7 @@
    "name": "BIMaghreb",
    "url": "https://bimaghreb.com/",
    "logo": "https://bimaghreb.com/assets/logo-icon.svg?v=1ea5dbb9",
-   "description": "Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model. Stages, projects, articles.",
+   "description": "Structural design of reinforced concrete and steel buildings in Morocco, from concept to construction drawings, on the BIM model. Phases, projects, articles.",
    "areaServed": {
     "@type": "Country",
     "name": "Morocco"
@@ -84,14 +84,14 @@
      (fragments/navigation.html) ; le pied est commun (fragments/pied.html). -->
 <a class="skip" href="#contenu">Skip to content</a>
 
-<!-- HOME (redesign of 13/11/2026, “Stages” direction; template: gabarit.html).
+<!-- HOME (redesign of 13/11/2026, “Phases” direction; template: gabarit.html).
      The projects section is GENERATED: faire_travaux.py, from site_source/projets/. -->
 
   <header class="hero" id="hero">
     <div class="hero__sheet">
       <nav class="hero__nav" aria-label="Main navigation">
         <ul class="hero__links hero__links--start">
-          <li><a href="#phases">Stages</a></li>
+          <li><a href="#phases">Phases</a></li>
           <li><a href="#travaux">Projects</a></li>
           <li><a href="#demarche">Approach</a></li>
         </ul>
@@ -127,11 +127,11 @@
   <main id="contenu">
     <section class="phases" id="phases" aria-labelledby="phases-titre">
       <div class="phases__head wrap grid">
-        <h2 id="phases-titre" data-reveal>A study for every stage</h2>
-        <p class="phases__statement" data-reveal style="--d: 90ms">Pick the stage your project has reached: what gets decided, what you receive, what to send.</p>
+        <h2 id="phases-titre" data-reveal>A study for every phase</h2>
+        <p class="phases__statement" data-reveal style="--d: 90ms">Pick the phase your project has reached: what gets decided, what you receive, what to send.</p>
       </div>
       <!-- sans script : pas d'onglets, les trois phases se lisent a la suite -->
-      <div class="phases__tabs wrap" role="tablist" aria-label="Project stage">
+      <div class="phases__tabs wrap" role="tablist" aria-label="Project phase">
         <button class="phases__tab" type="button" role="tab" id="onglet-conception" aria-controls="phase-conception" aria-selected="true">Concept</button>
         <button class="phases__tab" type="button" role="tab" id="onglet-avant-projet" aria-controls="phase-avant-projet" aria-selected="false" tabindex="-1">Preliminary design</button>
         <button class="phases__tab" type="button" role="tab" id="onglet-execution" aria-controls="phase-execution" aria-selected="false" tabindex="-1">Detailed design</button>
@@ -146,7 +146,7 @@
               <div class="phase__col"><h4>What you receive</h4><ul><li>Structural scheme drawings</li><li>Preliminary sizing report</li><li>Preliminary quantities</li></ul></div>
               <div class="phase__col"><h4>What to send</h4><ul><li>Sketch or architectural drawings</li><li>Site location</li><li>Number of storeys and use</li></ul></div>
             </div>
-            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=Structural%20design%2C%20stage%3A%20Concept&amp;body=Project%3A%20%0ALocation%3A%20%0AStage%3A%20Concept%0ADocuments%20attached%3A%20sketch%20or%20architectural%20drawings%2C%20site%20location%2C%20number%20of%20storeys%20and%20use%0A">Write about this stage</a></p>
+            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=Structural%20design%2C%20phase%3A%20Concept&amp;body=Project%3A%20%0ALocation%3A%20%0APhase%3A%20Concept%0ADocuments%20attached%3A%20sketch%20or%20architectural%20drawings%2C%20site%20location%2C%20number%20of%20storeys%20and%20use%0A">Write about this phase</a></p>
           </div>
           <img class="phase__photo" src="../assets/accueil/modelisation-3d-ecran-800.webp?v=19ae14f7" width="800" height="1000" loading="lazy" decoding="async" alt="Workstation: a structural frame modelled in 3D on screen">
         </div>
@@ -159,7 +159,7 @@
               <div class="phase__col"><h4>What you receive</h4><ul><li>Design assumptions</li><li>General arrangement drawings</li><li>Calculation report</li><li>Quantity take-off</li></ul></div>
               <div class="phase__col"><h4>What to send</h4><ul><li>Agreed architectural drawings</li><li>Geotechnical report</li><li>Special loads: equipment, storage</li></ul></div>
             </div>
-            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=Structural%20design%2C%20stage%3A%20Preliminary%20design&amp;body=Project%3A%20%0ALocation%3A%20%0AStage%3A%20Preliminary%20design%0ADocuments%20attached%3A%20agreed%20architectural%20drawings%2C%20geotechnical%20report%2C%20special%20loads%3A%20equipment%2C%20storage%0A">Write about this stage</a></p>
+            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=Structural%20design%2C%20phase%3A%20Preliminary%20design&amp;body=Project%3A%20%0ALocation%3A%20%0APhase%3A%20Preliminary%20design%0ADocuments%20attached%3A%20agreed%20architectural%20drawings%2C%20geotechnical%20report%2C%20special%20loads%3A%20equipment%2C%20storage%0A">Write about this phase</a></p>
           </div>
           <img class="phase__photo" src="../assets/photos/beton-arme-cage-armatures-1200.webp?v=5682dd5f" srcset="../assets/photos/beton-arme-cage-armatures-640.webp?v=5223291a 640w, ../assets/photos/beton-arme-cage-armatures-1200.webp?v=5682dd5f 1200w" sizes="(max-width: 1099px) 100vw, 32vw" width="1200" height="800" loading="lazy" decoding="async" alt="Reinforcement cage of a reinforced concrete structure, before pouring">
         </div>
@@ -172,7 +172,7 @@
               <div class="phase__col"><h4>What you receive</h4><ul><li>Calculation reports</li><li>General arrangement and reinforcement drawings</li><li>Bar bending schedules</li><li>Detailed quantity take-off and cost estimate</li></ul></div>
               <div class="phase__col"><h4>What to send</h4><ul><li>Architectural drawings issued for construction</li><li>Geotechnical report</li><li>Openings required by other trades</li></ul></div>
             </div>
-            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=Structural%20design%2C%20stage%3A%20Detailed%20design&amp;body=Project%3A%20%0ALocation%3A%20%0AStage%3A%20Detailed%20design%0ADocuments%20attached%3A%20architectural%20drawings%20issued%20for%20construction%2C%20geotechnical%20report%2C%20openings%20required%20by%20other%20trades%0A">Write about this stage</a></p>
+            <p class="phase__action"><a class="button" href="mailto:bimaghreb@outlook.com?subject=Structural%20design%2C%20phase%3A%20Detailed%20design&amp;body=Project%3A%20%0ALocation%3A%20%0APhase%3A%20Detailed%20design%0ADocuments%20attached%3A%20architectural%20drawings%20issued%20for%20construction%2C%20geotechnical%20report%2C%20openings%20required%20by%20other%20trades%0A">Write about this phase</a></p>
           </div>
           <img class="phase__photo" src="../assets/photos/ferraillage-ligatures-960.webp?v=1bc4abec" srcset="../assets/photos/ferraillage-ligatures-480.webp?v=92df1a3b 480w, ../assets/photos/ferraillage-ligatures-960.webp?v=1bc4abec 960w" sizes="(max-width: 1099px) 100vw, 32vw" width="960" height="1200" loading="lazy" decoding="async" alt="Steel fixer tying a reinforcement mat">
         </div>
@@ -257,11 +257,12 @@
         <div class="method__head">
           <h2 id="demarche-titre" data-reveal>Approach</h2>
           <p class="method__statement" data-reveal style="--d: 90ms">Calculation and drawing handled as one workflow.</p>
+          <p class="method__more" data-reveal style="--d: 120ms"><a class="link" href="../en/bim-morocco/">BIM in Morocco, explained</a></p>
           <img class="method__photo" data-reveal src="../assets/photos/charpente-metallique-ossature-1200.webp?v=e40ba6a3" srcset="../assets/photos/charpente-metallique-ossature-640.webp?v=7af9ab14 640w, ../assets/photos/charpente-metallique-ossature-1200.webp?v=e40ba6a3 1200w" sizes="(max-width: 1099px) 100vw, 40vw" width="1200" height="800" loading="lazy" decoding="async" alt="Steel frame being erected">
         </div>
         <ul class="method__items">
           <li data-reveal><h3>Model and calculations developed together</h3><p>The BIM model and the calculation report draw on the same data. This common basis removes any gap between the model, the calculations and the drawings issued to site.</p></li>
-          <li data-reveal><h3>Quantities and cost estimate</h3><p>Preliminary quantities at design stage, detailed quantity take-off from the construction drawings, schedules, then the cost estimate.</p></li>
+          <li data-reveal><h3>Quantities and cost estimate</h3><p>Preliminary quantities at design phase, detailed quantity take-off from the construction drawings, schedules, then the cost estimate.</p></li>
           <li data-reveal><h3>The clause, always cited</h3><p>Every check carries the reference of the clause it relies on. A calculation report must be open to review and challenge, clause by clause.</p></li>
           <li data-reveal><h3>Explicit assumptions</h3><p>Allowable bearing pressure, concrete class, concrete cover, seismic category: the assumptions are stated at the top of the report.</p></li>
           <li data-reveal><h3>Traceability</h3><p>Dated revisions, recorded assumptions, readable calculation sheets. A calculation that cannot be picked up again six months later has no value.</p></li>
@@ -290,14 +291,14 @@
       <img class="visit__photo" src="../assets/accueil/ossature-acier-vue-aerienne-1000.webp?v=608120cd" srcset="../assets/accueil/ossature-acier-vue-aerienne-640.webp?v=041ecbc0 640w, ../assets/accueil/ossature-acier-vue-aerienne-1000.webp?v=608120cd 1000w, ../assets/accueil/ossature-acier-vue-aerienne-2000.webp?v=70526da3 2000w" sizes="100vw" width="2000" height="1296" loading="lazy" decoding="async" alt="Steel frame of a building being erected on its plot, aerial view">
       <div class="visit__card" data-reveal>
         <h2 id="contact-titre">Get in touch</h2>
-        <p class="visit__intro">For a structure to be designed, describe the project, its location and the current design stage.</p>
+        <p class="visit__intro">For a structure to be designed, describe the project, its location and the current design phase.</p>
         <dl class="visit__rows">
           <div><dt>Email</dt><dd><a href="mailto:bimaghreb@outlook.com">bimaghreb@outlook.com</a></dd></div>
           <div><dt>Phone</dt><dd><a href="tel:+212719488717">+212&nbsp;7&nbsp;19&nbsp;48&nbsp;87&nbsp;17</a></dd></div>
           <div><dt>Social</dt><dd><a href="https://www.linkedin.com/company/bimaghrebengineering/" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://www.instagram.com/bimaghreb/" target="_blank" rel="noopener">Instagram</a></dd></div>
           <div><dt>Location</dt><dd>Morocco</dd></div>
         </dl>
-        <a class="button button--card" href="mailto:bimaghreb@outlook.com?subject=Structural%20design&amp;body=Project%3A%20%0ALocation%3A%20%0ACurrent%20design%20stage%3A%20%0A">Write an email</a>
+        <a class="button button--card" href="mailto:bimaghreb@outlook.com?subject=Structural%20design&amp;body=Project%3A%20%0ALocation%3A%20%0ACurrent%20design%20phase%3A%20%0A">Write an email</a>
       </div>
     </section>
   </main>
@@ -312,10 +313,11 @@
     <nav class="foot__col" aria-label="Footer" data-reveal style="--d: 70ms">
       <p class="foot__first">Navigation</p>
       <ul>
-        <li><a href="../en/#phases">Stages</a></li>
+        <li><a href="../en/#phases">Phases</a></li>
         <li><a href="../en/#travaux">Projects</a></li>
         <li><a href="../en/#demarche">Approach</a></li>
         <li><a href="../en/blog/">Articles</a></li>
+        <li><a href="../en/bim-morocco/">BIM in Morocco</a></li>
         <li><a href="../en/#contact">Contact</a></li>
       </ul>
     </nav>

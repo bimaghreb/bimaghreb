@@ -15,6 +15,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://bimaghreb.com/bim-maroc/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://bimaghreb.com/en/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -25,6 +31,12 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bimaghreb.com/en/bim-morocco/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 {% for post in site.posts %}  <url>
     <loc>https://bimaghreb.com{{ post.url }}</loc>

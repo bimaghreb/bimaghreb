@@ -8,7 +8,9 @@ Le site présente les phases d'une étude de structure (conception, avant-projet
 
 - [Accueil](https://bimaghreb.com/): phases d'étude, ouvrages étudiés, démarche, contact
 - [Articles](https://bimaghreb.com/blog/): notes de pratique sur la modélisation BIM et le calcul de structures
-- [Home (English)](https://bimaghreb.com/en/): stages, selected projects, approach, contact
+- [Le BIM au Maroc](https://bimaghreb.com/bim-maroc/): le Building Information Modeling expliqué au maître d'ouvrage
+- [Building Information Modeling (BIM) in Morocco](https://bimaghreb.com/en/bim-morocco/): BIM explained for building owners
+- [Home (English)](https://bimaghreb.com/en/): phases, selected projects, approach, contact
 - [Articles (English)](https://bimaghreb.com/en/blog/): practice notes on BIM modelling and structural design
 
 ## Articles
