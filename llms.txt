@@ -15,6 +15,8 @@ Le site présente les phases d'une étude de structure (conception, avant-projet
 
 ## Articles
 
+- [Analyse sismique RPS 2000 (version 2011) dans Robot : réglages et vérifications](https://bimaghreb.com/blog/rps-2000-robot-analyse-sismique/)
+- [Déplacements sismiques dans Robot : faut-il les multiplier par K ?](https://bimaghreb.com/blog/deplacements-sismiques-robot-coefficient-k/)
 - [Numéros de barres : de Robot vers Revit, automatiquement](https://bimaghreb.com/blog/numeros-barres-robot-vers-revit/)
 - [Modèle analytique Revit : repérer les nœuds déconnectés avant l'export](https://bimaghreb.com/blog/controle-modele-analytique-revit/)
 - [Poteaux et poutres en béton armé : des familles Revit prêtes pour Robot](https://bimaghreb.com/blog/familles-revit-beton-arme-robot/)

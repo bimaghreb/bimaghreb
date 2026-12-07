@@ -7,7 +7,7 @@ date: 2026-09-26 10:00:00 +0100
 
 A disconnected analytical node cannot be seen in an ordinary Revit view. It shows up at the analysis stage: bars supported by nothing, instability warnings, results to redo. It is better to find it before the export.
 
-Here are the two checks I use to do so. The screenshots come from the French version of Revit; the commands are in the same place in the English version.
+Two checks make this possible. The screenshots come from the French version of Revit; the commands are in the same place in the English version.
 
 ## 1. Make disconnected nodes visible
 
@@ -33,11 +33,11 @@ Disconnected nodes then stand out at once, close up as well as across the whole 
 
 ## 2. List the defects with PowerPack
 
-The filter shows the defects; it does not count them. For a complete list, I use the **Detect Errors** command of Graitec PowerPack for Revit. It flags elements that are too close to be distinct, yet are not connected.
+The filter shows the defects; it does not count them. For a complete list, use the **Detect Errors** command of Graitec PowerPack for Revit. It flags elements that are too close to be distinct, yet are not connected.
 
 ![The error detection command in the PowerPack ribbon](/assets/blog/controle-modele-analytique/06-powerpack-ruban.png)
 
-**Set the tolerance.** I set it to 3 cm (0.03 m): any smaller gap between two elements is reported as an error.
+**Set the tolerance.** A value of 3 cm (0.03 m) works well: any smaller gap between two elements is reported as an error.
 
 ![Tolerance set to 0.03 m](/assets/blog/controle-modele-analytique/07-tolerance.png)
 

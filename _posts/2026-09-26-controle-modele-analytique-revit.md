@@ -1,13 +1,13 @@
 ---
 title: "Modèle analytique Revit : repérer les nœuds déconnectés avant l'export"
-titre_court: "Modèle analytique Revit : les nœuds déconnectés"
+titre_court: "Modèle analytique Revit : les nœuds déconnectés"
 description: "Deux contrôles pour trouver et corriger les nœuds analytiques déconnectés avant d'envoyer un modèle Revit au calcul : un filtre de vue, puis le contrôle analytique de Graitec PowerPack."
 date: 2026-09-26 10:00:00 +0100
 ---
 
 Un nœud analytique déconnecté ne se voit pas dans une vue courante de Revit. Il se découvre au calcul : barres qui ne s'appuient sur rien, avertissements d'instabilité, résultats à reprendre. Mieux vaut le trouver avant l'export.
 
-Voici les deux contrôles que j'utilise pour y parvenir.
+Deux contrôles permettent d'y parvenir.
 
 ## 1. Rendre les nœuds déconnectés visibles
 
@@ -33,11 +33,11 @@ Les nœuds déconnectés ressortent alors immédiatement, de près comme sur l'e
 
 ## 2. Recenser les défauts avec PowerPack
 
-Le filtre montre les défauts ; il ne les compte pas. Pour une liste exhaustive, j'utilise la commande **Contrôle analytique** de Graitec PowerPack pour Revit. Elle relève les éléments trop proches pour être distincts, mais qui ne sont pas connectés.
+Le filtre montre les défauts ; il ne les compte pas. Pour une liste exhaustive, on utilise la commande **Contrôle analytique** de Graitec PowerPack pour Revit. Elle relève les éléments trop proches pour être distincts, mais qui ne sont pas connectés.
 
 ![La commande Contrôle analytique dans le ruban de PowerPack](/assets/blog/controle-modele-analytique/06-powerpack-ruban.png)
 
-**Régler la tolérance.** Je la fixe à 3 cm (0,03 m) : tout écart inférieur entre deux éléments est signalé comme une erreur.
+**Régler la tolérance.** Une valeur de 3 cm (0,03 m) convient : tout écart inférieur entre deux éléments est signalé comme une erreur.
 
 ![Réglage de la tolérance à 0,03 m](/assets/blog/controle-modele-analytique/07-tolerance.png)
 
