@@ -72,7 +72,7 @@ The tricky point is the factor K. Robot divides the seismic forces by K, but it 
 
 The total lateral displacement is limited to 0.004 H, H being the total height of the building (eq. 8.4). It is read in the storey table: it is the largest displacement of a node, torsion included, not the sum of the storey drifts, which may be smaller.
 
-Unlike equation 8.3, equation 8.4 does not involve K. The total displacement is therefore assessed, like Δel, under the reduced design actions: it is the value displayed by Robot divided by K. Comparing it as displayed with 0.004 H remains acceptable, but makes the check K times stricter.
+Unlike equation 8.3, equation 8.4 does not involve K. Read literally, the total displacement is assessed, like Δel, under the reduced design actions: it is the value displayed by Robot divided by K. Comparing it as displayed with 0.004 H remains acceptable, but makes the check K times stricter.
 
 ### 5.4 Stability index θ
 
@@ -94,6 +94,6 @@ Robot carries out the analysis; compliance with RPS still has to be demonstrated
 
 - the same ψ in the masses and in the combinations;
 - the base shear, at least 0.90 times the static force;
-- Robot's displacements taken as displayed for inter-storey drift (they already include K), and divided by K for the total displacement;
+- Robot's displacements taken as displayed for inter-storey drift (they already include K), and divided by K for the total displacement (literal reading of eq. 8.4);
 - the index θ computed with Robot's drift and the reduced shear;
 - the eccentricity derived from the coordinates of the centres of mass and rigidity.

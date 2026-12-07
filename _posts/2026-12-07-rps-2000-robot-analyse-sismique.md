@@ -72,7 +72,7 @@ Le point délicat est le facteur K. Robot divise les efforts sismiques par K, ma
 
 Le déplacement latéral total est limité à 0,004 H, H étant la hauteur totale du bâtiment (éq. 8.4). Il se lit dans la table des étages : c'est le plus grand déplacement d'un nœud, torsion comprise, et non la somme des déplacements relatifs des étages, qui peut être plus faible.
 
-Contrairement à l'équation 8.3, l'équation 8.4 ne fait pas intervenir K. Le déplacement total s'évalue donc, comme Δel, sous les actions de calcul réduites : c'est la valeur affichée par Robot divisée par K. La comparer telle quelle à 0,004 H reste admissible, mais revient à durcir la vérification d'un facteur K.
+Contrairement à l'équation 8.3, l'équation 8.4 ne fait pas intervenir K. En lecture littérale, le déplacement total s'évalue, comme Δel, sous les actions de calcul réduites : c'est la valeur affichée par Robot divisée par K. La comparer telle quelle à 0,004 H reste admissible, mais revient à durcir la vérification d'un facteur K.
 
 ### 5.4 Indice de stabilité θ
 
@@ -94,6 +94,6 @@ Robot conduit le calcul ; la conformité au RPS reste à démontrer. Cinq cont
 
 - le même ψ dans les masses et dans les combinaisons ;
 - l'effort tranchant à la base, au moins égal à 0,90 fois l'effort statique ;
-- les déplacements de Robot pris tels quels entre étages (ils incluent déjà K), et divisés par K pour le déplacement total ;
+- les déplacements de Robot pris tels quels entre étages (ils incluent déjà K), et divisés par K pour le déplacement total (lecture littérale de l'éq. 8.4) ;
 - l'indice θ calculé avec le déplacement de Robot et l'effort tranchant réduit ;
 - l'excentricité tirée des coordonnées des centres de masse et de rigidité.

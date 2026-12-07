@@ -71,7 +71,7 @@ The displacements of an RPS seismic case in Robot are therefore **K·Δel**, the
 | Total displacement Δg ≤ 0.004 H (eq. 8.4) | The displayed value divided by K (see below) |
 | Stability index θ (art. 8.2.3) | θ = W·δ / (V·h), with δ the displayed drift and V the reduced storey shear |
 
-**The case of the total displacement.** Unlike equation 8.3, equation 8.4 does not involve K. The total displacement is therefore assessed, like Δel, under the reduced design actions: it is the value displayed by Robot divided by K. Comparing it as displayed with 0.004 H remains acceptable, but makes the check K times stricter.
+**The case of the total displacement.** Unlike equation 8.3, equation 8.4 does not involve K. Read literally, the total displacement is assessed, like Δel, under the reduced design actions: it is the value displayed by Robot divided by K. Comparing it as displayed with 0.004 H remains acceptable, but makes the check K times stricter.
 
 The opposite mistake, multiplying by K a second time, does not endanger the structure: it overestimates the drifts and θ by the factor K, between 2 and 5 for a reinforced concrete frame. But it leads to declaring compliant structures non-compliant, and to stiffening them for no reason.
 
@@ -88,6 +88,6 @@ The behaviour described here was observed in Robot 2026. Checking it on another 
 In Robot, for an RPS 2011 seismic case:
 
 - the **forces** are reduced by K;
-- the **displacements** are not: they already equal K·Δel and are compared directly with the inter-storey drift limit; for the total displacement, whose formula does not contain K, they are divided by K.
+- the **displacements** are not: they already equal K·Δel and are compared directly with the inter-storey drift limit; for the total displacement, whose formula does not contain K, they are divided by K under a literal reading.
 
 This test complements the general procedure described in [RPS 2000 (2011 version) seismic analysis in Robot: settings and checks](/en/blog/rps-2000-robot-analyse-sismique/).

@@ -71,7 +71,7 @@ Les déplacements d'un cas sismique RPS dans Robot valent donc **K·Δel**, c'es
 | Déplacement total Δg ≤ 0,004 H (éq. 8.4) | La valeur affichée divisée par K (voir ci-dessous) |
 | Indice de stabilité θ (art. 8.2.3) | θ = W·δ / (V·h), avec δ le déplacement relatif affiché et V l'effort tranchant réduit de l'étage |
 
-**Le cas du déplacement total.** Contrairement à l'équation 8.3, l'équation 8.4 ne fait pas intervenir K. Le déplacement total s'évalue donc, comme Δel, sous les actions de calcul réduites : c'est la valeur affichée par Robot divisée par K. La comparer telle quelle à 0,004 H reste admissible, mais revient à durcir la vérification d'un facteur K.
+**Le cas du déplacement total.** Contrairement à l'équation 8.3, l'équation 8.4 ne fait pas intervenir K. En lecture littérale, le déplacement total s'évalue, comme Δel, sous les actions de calcul réduites : c'est la valeur affichée par Robot divisée par K. La comparer telle quelle à 0,004 H reste admissible, mais revient à durcir la vérification d'un facteur K.
 
 L'erreur inverse, multiplier une seconde fois par K, ne met pas l'ouvrage en danger : elle surestime les déplacements entre étages et θ dans le rapport K, soit 2 à 5 pour un portique en béton armé. Mais elle conduit à déclarer non conformes des structures qui le sont, et à les rigidifier sans raison.
 
@@ -88,6 +88,6 @@ Le comportement décrit ici a été constaté sur Robot 2026. Le contrôle sur u
 Dans Robot, pour un cas sismique RPS 2011 :
 
 - les **efforts** sont réduits par K ;
-- les **déplacements** ne le sont pas : ils valent déjà K·Δel et se comparent directement à la limite des déplacements entre étages ; pour le déplacement total, dont la formule ne contient pas K, ils se divisent par K.
+- les **déplacements** ne le sont pas : ils valent déjà K·Δel et se comparent directement à la limite des déplacements entre étages ; pour le déplacement total, dont la formule ne contient pas K, ils se divisent par K en lecture littérale.
 
 Cet essai complète la démarche générale décrite dans [Analyse sismique RPS 2000 (version 2011) dans Robot : réglages et vérifications](/blog/rps-2000-robot-analyse-sismique/).
